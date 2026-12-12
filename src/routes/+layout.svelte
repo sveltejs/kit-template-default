@@ -1,10 +1,15 @@
 <script>
+	import favicon from '#lib/assets/favicon.svg';
 	import Header from './Header.svelte';
 	import './layout.css';
 
 	/** @type {{children: import('svelte').Snippet}} */
 	let { children } = $props();
 </script>
+
+<svelte:head>
+	<link rel="icon" href={favicon} />
+</svelte:head>
 
 <div class="app">
 	<Header />
